@@ -45,5 +45,10 @@ python run_odev2_pipeline.py
 - vector_size = 100 veya 300
 - lemmatized ve stemmed
 
+I wanted to upload all the project files (code, models, report) to GitHub, but GitHub didn't accept them because the model files were too large. So, to keep all the files (including code) in one place, I uploaded them to Google Drive. The link is publicly shared and included in the report
+For your information, have a good day
+
+https://drive.google.com/drive/folders/1aq7AdtPJqUb_dtQA6LubGazAjSNyRZd7?usp=sharing
+
 
 
