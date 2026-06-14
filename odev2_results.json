@@ -1,0 +1,1796 @@
+{
+  "query": {
+    "row": 0,
+    "title": "Ad sales boost Time Warner profit",
+    "category": "business",
+    "text_lemmatized": "quarterly profit u medium giant timewarner jumped bn three month december yearearlier firm one biggest investor google benefited sale highspeed internet connection higher advert sale timewarner said fourth quarter sale rose bn bn profit buoyed oneoff gain offset profit dip warner bros less user aol time warner said friday owns searchengine google internet business aol mixed fortune lost subscriber fourth quarter profit lower preceding three quarter however company said aols underlying profit exceptional item rose back stronger internet advertising revenue hope increase subscriber offering online service free timewarner internet customer try sign aols existing customer highspeed broadband timewarner also restate result following probe u security exchange commission sec close concluding time warner fourth quarter profit slightly better analyst expectation film division saw profit slump helped boxoffice flop alexander catwoman sharp contrast yearearlier third final film lord ring trilogy boosted result fullyear timewarner posted profit bn performance revenue grew bn financial performance strong meeting exceeding fullyear objective greatly enhancing flexibility chairman chief executive richard parson said timewarner projecting operating earnings growth around also expects higher revenue wider profit margin timewarner restate account part effort resolve inquiry aol u market regulator already offered pay settle charge deal review sec company said unable estimate amount needed set aside legal reserve previously set intends adjust way account deal german music publisher bertelsmanns purchase stake aol europe reported advertising revenue book sale stake aol europe loss value stake",
+    "text_stemmed": "quarterli profit us media giant timewarn jump bn three month decemb yearearli firm one biggest investor googl benefit sale highspe internet connect higher advert sale timewarn said fourth quarter sale rose bn bn profit buoy oneoff gain offset profit dip warner bro less user aol time warner said friday own searchengin googl internet busi aol mix fortun lost subscrib fourth quarter profit lower preced three quarter howev compani said aol underli profit except item rose back stronger internet advertis revenu hope increas subscrib offer onlin servic free timewarn internet custom tri sign aol exist custom highspe broadband timewarn also restat result follow probe us secur exchang commiss sec close conclud time warner fourth quarter profit slightli better analyst expect film divis saw profit slump help boxoffic flop alexand catwoman sharp contrast yearearli third final film lord ring trilog boost result fullyear timewarn post profit bn perform revenu grew bn financi perform strong meet exceed fullyear object greatli enhanc flexibl chairman chief execut richard parson said timewarn project oper earn growth around also expect higher revenu wider profit margin timewarn restat account part effort resolv inquiri aol us market regul alreadi offer pay settl charg deal review sec compani said unabl estim amount need set asid legal reserv previous set intend adjust way account deal german music publish bertelsmann purchas stake aol europ report advertis revenu book sale stake aol europ loss valu stake"
+  },
+  "nearest_words": {
+    "word2vec_lemmatized_cbow_win2_dim100": [
+      [
+        "authority",
+        0.7494364380836487
+      ],
+      [
+        "tory",
+        0.7103433609008789
+      ],
+      [
+        "eu",
+        0.7086586356163025
+      ],
+      [
+        "change",
+        0.6851085424423218
+      ],
+      [
+        "plan",
+        0.6742010116577148
+      ]
+    ],
+    "word2vec_lemmatized_skipgram_win2_dim100": [
+      [
+        "authority",
+        0.6141719222068787
+      ],
+      [
+        "administration",
+        0.5912242531776428
+      ],
+      [
+        "quango",
+        0.5866471529006958
+      ],
+      [
+        "congress",
+        0.5824739933013916
+      ],
+      [
+        "wto",
+        0.5811576843261719
+      ]
+    ],
+    "word2vec_lemmatized_cbow_win4_dim100": [
+      [
+        "proposal",
+        0.8021288514137268
+      ],
+      [
+        "eu",
+        0.779392659664154
+      ],
+      [
+        "plan",
+        0.7791491746902466
+      ],
+      [
+        "promised",
+        0.7633441686630249
+      ],
+      [
+        "immigration",
+        0.7569276094436646
+      ]
+    ],
+    "word2vec_lemmatized_skipgram_win4_dim100": [
+      [
+        "quango",
+        0.6357771754264832
+      ],
+      [
+        "reform",
+        0.6052186489105225
+      ],
+      [
+        "reassure",
+        0.5921069383621216
+      ],
+      [
+        "unfair",
+        0.5898723602294922
+      ],
+      [
+        "taxation",
+        0.5830275416374207
+      ]
+    ],
+    "word2vec_lemmatized_cbow_win2_dim300": [
+      [
+        "plan",
+        0.7425023317337036
+      ],
+      [
+        "eu",
+        0.7374985218048096
+      ],
+      [
+        "authority",
+        0.7209888696670532
+      ],
+      [
+        "proposal",
+        0.7189192771911621
+      ],
+      [
+        "tory",
+        0.7130447626113892
+      ]
+    ],
+    "word2vec_lemmatized_skipgram_win2_dim300": [
+      [
+        "authority",
+        0.603675127029419
+      ],
+      [
+        "congress",
+        0.5700345039367676
+      ],
+      [
+        "unless",
+        0.5655563473701477
+      ],
+      [
+        "administration",
+        0.5512007474899292
+      ],
+      [
+        "policing",
+        0.5473710894584656
+      ]
+    ],
+    "word2vec_lemmatized_cbow_win4_dim300": [
+      [
+        "eu",
+        0.8437712788581848
+      ],
+      [
+        "proposal",
+        0.8288227915763855
+      ],
+      [
+        "plan",
+        0.8223285675048828
+      ],
+      [
+        "budget",
+        0.7977206707000732
+      ],
+      [
+        "promised",
+        0.7949607968330383
+      ]
+    ],
+    "word2vec_lemmatized_skipgram_win4_dim300": [
+      [
+        "reform",
+        0.5573767423629761
+      ],
+      [
+        "quango",
+        0.5566021800041199
+      ],
+      [
+        "unfair",
+        0.5222645401954651
+      ],
+      [
+        "authority",
+        0.5144814252853394
+      ],
+      [
+        "corruption",
+        0.5128990411758423
+      ]
+    ],
+    "word2vec_stemmed_cbow_win2_dim100": [
+      [
+        "author",
+        0.7392412424087524
+      ],
+      [
+        "eu",
+        0.7103604674339294
+      ],
+      [
+        "regul",
+        0.667559802532196
+      ],
+      [
+        "congress",
+        0.6514161825180054
+      ],
+      [
+        "loop",
+        0.639778196811676
+      ]
+    ],
+    "word2vec_stemmed_skipgram_win2_dim100": [
+      [
+        "congress",
+        0.6138411164283752
+      ],
+      [
+        "author",
+        0.6058129668235779
+      ],
+      [
+        "defenc",
+        0.5924161076545715
+      ],
+      [
+        "voluntari",
+        0.5920516848564148
+      ],
+      [
+        "administr",
+        0.5849877595901489
+      ]
+    ],
+    "word2vec_stemmed_cbow_win4_dim100": [
+      [
+        "eu",
+        0.7676058411598206
+      ],
+      [
+        "reform",
+        0.7291049361228943
+      ],
+      [
+        "propos",
+        0.7203988432884216
+      ],
+      [
+        "immigr",
+        0.715739369392395
+      ],
+      [
+        "polici",
+        0.7118947505950928
+      ]
+    ],
+    "word2vec_stemmed_skipgram_win4_dim100": [
+      [
+        "quango",
+        0.6392083764076233
+      ],
+      [
+        "voluntari",
+        0.6239331364631653
+      ],
+      [
+        "congress",
+        0.604478120803833
+      ],
+      [
+        "curb",
+        0.5904982686042786
+      ],
+      [
+        "rethink",
+        0.5794422030448914
+      ]
+    ],
+    "word2vec_stemmed_cbow_win2_dim300": [
+      [
+        "author",
+        0.7437930107116699
+      ],
+      [
+        "eu",
+        0.7138350605964661
+      ],
+      [
+        "loop",
+        0.6782018542289734
+      ],
+      [
+        "polici",
+        0.6644887924194336
+      ],
+      [
+        "organis",
+        0.652949869632721
+      ]
+    ],
+    "word2vec_stemmed_skipgram_win2_dim300": [
+      [
+        "congress",
+        0.6105250120162964
+      ],
+      [
+        "author",
+        0.6029133200645447
+      ],
+      [
+        "voluntari",
+        0.5907351970672607
+      ],
+      [
+        "quango",
+        0.5874549746513367
+      ],
+      [
+        "administr",
+        0.587386965751648
+      ]
+    ],
+    "word2vec_stemmed_cbow_win4_dim300": [
+      [
+        "eu",
+        0.8094643354415894
+      ],
+      [
+        "reform",
+        0.7900043725967407
+      ],
+      [
+        "propos",
+        0.7873214483261108
+      ],
+      [
+        "polici",
+        0.7561579942703247
+      ],
+      [
+        "pledg",
+        0.7428327202796936
+      ]
+    ],
+    "word2vec_stemmed_skipgram_win4_dim300": [
+      [
+        "quango",
+        0.5694356560707092
+      ],
+      [
+        "voluntari",
+        0.5496953725814819
+      ],
+      [
+        "welfar",
+        0.537456750869751
+      ],
+      [
+        "corrupt",
+        0.5367643237113953
+      ],
+      [
+        "congress",
+        0.5326162576675415
+      ]
+    ]
+  },
+  "results": {
+    "word2vec_lemmatized_cbow_win2_dim100": [
+      {
+        "doc_id": 49,
+        "cosine": 0.992,
+        "title": "Bad weather hits Nestle sales",
+        "category": "business",
+        "text": "combination bad weather rising raw material cost sluggish european economy hit sale swiss food drink giant nestle revenue dipped bn swiss franc bn bn sale ice cream mineral water dampened wet summer however nestle profit margin helped strong performance america china nestle raise dividend paying back debt nestle said strength swiss franc u dollar disposal business challenging trading condition europe dented sale poor summer across continent contrast prolonged heat wave severely affected demand ice cream sale bottled water also fell although chocolate coffee frozen good petcare product performed better elsewhere nestle said enjoyed exceptional year north america outperforming market term sale growth nestle added performed strongly africa asia despite impact high oil price political instability nestle total earnings interest remained broadly flat past year despite company managing boost profit margin well increasing dividend nestle plan buy back share worth bn swiss franc looking forward nestle forecast organic earnings growth although warned trading would remain competitive uncertainty remains future perrier iconic french mineral water owned nestle perrier locked longstanding dispute union productivity level business lead nestle consider selling firm option selling perrier still table chief executive peter brabeckletmathe confirmed thursday",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 108,
+        "cosine": 0.9914,
+        "title": "Lufthansa flies back to profit",
+        "category": "business",
+        "text": "german airline lufthansa returned profit posting huge loss preliminary report airline announced net profit euro compared loss euro operating profit euro ten time lufthansa hit tough competition dip demand following iraq war killer sars virus also hit trouble u catering business last year lufthansa showed sign recovery even european u airline teetering brink bankruptcy board lufthansa recommended paying dividend euro per share shareholder get dividend company said give detail result march",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9908,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share online auction house ebay fell afterhours trade wednesday quarterly profit failed meet market expectation despite seeing net profit rise october december year earlier wall street expected ebay stock fell afterhours trade end nasdaq ebays net revenue quarter rose boosted growth paypal payment service excluding special item ebays profit cent share analyst expected cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earned sale bn ebay president chief executive meg whitman called outstanding success generated tremendous momentum im confident ever decision investment making today ensure bright future company community user around world said ebay forecast revenue bn bn earnings excluding item per share analyst previously estimated ebay would achieve revenue bn earnings per share excluding item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 479,
+        "cosine": 0.9907,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest software firm reported rise profit topping market expectation net income last quarter bn rupee bn year earlier profit forecast bn rupee wipro offer service call centre foreign client worked half company fortune list wipro said demand strong allowing increase price charged face result dont look exciting said apurva shah analyst askraymond james guidance positive pricing going good news thirdquarter sale rose bn rupee one problem identified wipro high turnover staff said employee business process outsourcing operation replaced get control said vicechairman vivek paul wipro majority owned india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 168,
+        "cosine": 0.9907,
+        "title": "Buyers snap up Jet Airways' shares",
+        "category": "business",
+        "text": "investor snapped share jet airway india biggest airline following launch much anticipated initial public offer ipo ipo million share fully sold within minute opening friday analyst expect jet raise least bn rupee offering interest jet ipo fuelled hope robust growth india air travel market share offer representing jet equity oversubscribed news agency reuters reported jet founded londonbased travel agent naresh goyal plan use cash buy new plane cut debt company grown rapidly since launched operation overtaking stateowned flag carrier indian airline however face stiff competition rival lowcost carrier jet ipo first series expected share offer indian company year move raise fund help business rapidlygrowing economy",
+        "semantic_score": 3
+      }
+    ],
+    "word2vec_lemmatized_skipgram_win2_dim100": [
+      {
+        "doc_id": 463,
+        "cosine": 0.9858,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share online auction house ebay fell afterhours trade wednesday quarterly profit failed meet market expectation despite seeing net profit rise october december year earlier wall street expected ebay stock fell afterhours trade end nasdaq ebays net revenue quarter rose boosted growth paypal payment service excluding special item ebays profit cent share analyst expected cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earned sale bn ebay president chief executive meg whitman called outstanding success generated tremendous momentum im confident ever decision investment making today ensure bright future company community user around world said ebay forecast revenue bn bn earnings excluding item per share analyst previously estimated ebay would achieve revenue bn earnings per share excluding item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 287,
+        "cosine": 0.9854,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "u behemoth general electric posted jump quarterly sale profit declared great shape benefiting growth initiative excellent global economy said ge chief executive jeff immelt ge u biggest firm based stock market valuation ge net profit bn bn final three month sale came bn group whose business range jet engine nbc television channel forecast sustained growth year next ge share rose news ending friday lower industry ge well material financial industrial sector picking said steve roukis analyst fund manager matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine business delivered least doubledigit earnings growth said mr immelt full year gain less spectacular still respectable net profit bn last year ge bought vivendi universal merging nbc form nbc universal success universal studio film ray portrait jazz musician ray charles helped boost earnings unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 479,
+        "cosine": 0.9829,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest software firm reported rise profit topping market expectation net income last quarter bn rupee bn year earlier profit forecast bn rupee wipro offer service call centre foreign client worked half company fortune list wipro said demand strong allowing increase price charged face result dont look exciting said apurva shah analyst askraymond james guidance positive pricing going good news thirdquarter sale rose bn rupee one problem identified wipro high turnover staff said employee business process outsourcing operation replaced get control said vicechairman vivek paul wipro majority owned india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 142,
+        "cosine": 0.9822,
+        "title": "Weak dollar trims Cadbury profits",
+        "category": "business",
+        "text": "world biggest confectionery firm cadbury schweppes reported modest rise profit weak dollar took bite result underlying pretax profit rose bn would higher currency movement stripped owner brand dairy milk dr pepper snapple generates sale outside uk cadbury said confident would hit target external commercial environment remains competitive confident strategy brand people deliver within goal range said chief executive todd stitzer modest profit rise expected analyst company said december poor summer weather hit soft drink sale europe cadbury said underlying sale growth helped confectionery brand including cadbury trident hall enjoyed successful year likeforlike sale drink sale strong growth u carbonated soft drink led dr pepper diet drink offset weaker sale europe cadbury added fuel growth costcutting programme saved bringing total cost saving since scheme began mid programme set close group factory shed workforce cadbury schweppes employ people worldwide uk",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 117,
+        "cosine": 0.9811,
+        "title": "Ericsson sees earnings improve",
+        "category": "business",
+        "text": "telecom equipment supplier ericsson posted rise fourth quarter profit thanks client like deutsche telekom upgrade network operating profit three month december bn kronor bn bn kronor last year share tumbled however company reported profit margin less forecast analyst third quarter ericsson share dropped kronor early trading thursday however company remained optimistic earnings outlook sale fourth quarter rose bn kronor longterm growth driver industry remain solid ericsson said statement chief executive carlhenric svanberg explained world population access mobile communication exciting company vision allcommunicating world added mr svanberg however warned extra demand driven sale already dissipated business usual added sale first three month would subject normal seasonality whole ericsson returned net profit bn kronor compared loss bn kronor sale climbed billion kronor bn kronor",
+        "semantic_score": 3
+      }
+    ],
+    "word2vec_lemmatized_cbow_win4_dim100": [
+      {
+        "doc_id": 463,
+        "cosine": 0.9905,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share online auction house ebay fell afterhours trade wednesday quarterly profit failed meet market expectation despite seeing net profit rise october december year earlier wall street expected ebay stock fell afterhours trade end nasdaq ebays net revenue quarter rose boosted growth paypal payment service excluding special item ebays profit cent share analyst expected cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earned sale bn ebay president chief executive meg whitman called outstanding success generated tremendous momentum im confident ever decision investment making today ensure bright future company community user around world said ebay forecast revenue bn bn earnings excluding item per share analyst previously estimated ebay would achieve revenue bn earnings per share excluding item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 108,
+        "cosine": 0.99,
+        "title": "Lufthansa flies back to profit",
+        "category": "business",
+        "text": "german airline lufthansa returned profit posting huge loss preliminary report airline announced net profit euro compared loss euro operating profit euro ten time lufthansa hit tough competition dip demand following iraq war killer sars virus also hit trouble u catering business last year lufthansa showed sign recovery even european u airline teetering brink bankruptcy board lufthansa recommended paying dividend euro per share shareholder get dividend company said give detail result march",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 49,
+        "cosine": 0.9882,
+        "title": "Bad weather hits Nestle sales",
+        "category": "business",
+        "text": "combination bad weather rising raw material cost sluggish european economy hit sale swiss food drink giant nestle revenue dipped bn swiss franc bn bn sale ice cream mineral water dampened wet summer however nestle profit margin helped strong performance america china nestle raise dividend paying back debt nestle said strength swiss franc u dollar disposal business challenging trading condition europe dented sale poor summer across continent contrast prolonged heat wave severely affected demand ice cream sale bottled water also fell although chocolate coffee frozen good petcare product performed better elsewhere nestle said enjoyed exceptional year north america outperforming market term sale growth nestle added performed strongly africa asia despite impact high oil price political instability nestle total earnings interest remained broadly flat past year despite company managing boost profit margin well increasing dividend nestle plan buy back share worth bn swiss franc looking forward nestle forecast organic earnings growth although warned trading would remain competitive uncertainty remains future perrier iconic french mineral water owned nestle perrier locked longstanding dispute union productivity level business lead nestle consider selling firm option selling perrier still table chief executive peter brabeckletmathe confirmed thursday",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 479,
+        "cosine": 0.988,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest software firm reported rise profit topping market expectation net income last quarter bn rupee bn year earlier profit forecast bn rupee wipro offer service call centre foreign client worked half company fortune list wipro said demand strong allowing increase price charged face result dont look exciting said apurva shah analyst askraymond james guidance positive pricing going good news thirdquarter sale rose bn rupee one problem identified wipro high turnover staff said employee business process outsourcing operation replaced get control said vicechairman vivek paul wipro majority owned india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 142,
+        "cosine": 0.988,
+        "title": "Weak dollar trims Cadbury profits",
+        "category": "business",
+        "text": "world biggest confectionery firm cadbury schweppes reported modest rise profit weak dollar took bite result underlying pretax profit rose bn would higher currency movement stripped owner brand dairy milk dr pepper snapple generates sale outside uk cadbury said confident would hit target external commercial environment remains competitive confident strategy brand people deliver within goal range said chief executive todd stitzer modest profit rise expected analyst company said december poor summer weather hit soft drink sale europe cadbury said underlying sale growth helped confectionery brand including cadbury trident hall enjoyed successful year likeforlike sale drink sale strong growth u carbonated soft drink led dr pepper diet drink offset weaker sale europe cadbury added fuel growth costcutting programme saved bringing total cost saving since scheme began mid programme set close group factory shed workforce cadbury schweppes employ people worldwide uk",
+        "semantic_score": 4
+      }
+    ],
+    "word2vec_lemmatized_skipgram_win4_dim100": [
+      {
+        "doc_id": 287,
+        "cosine": 0.9848,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "u behemoth general electric posted jump quarterly sale profit declared great shape benefiting growth initiative excellent global economy said ge chief executive jeff immelt ge u biggest firm based stock market valuation ge net profit bn bn final three month sale came bn group whose business range jet engine nbc television channel forecast sustained growth year next ge share rose news ending friday lower industry ge well material financial industrial sector picking said steve roukis analyst fund manager matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine business delivered least doubledigit earnings growth said mr immelt full year gain less spectacular still respectable net profit bn last year ge bought vivendi universal merging nbc form nbc universal success universal studio film ray portrait jazz musician ray charles helped boost earnings unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 117,
+        "cosine": 0.9816,
+        "title": "Ericsson sees earnings improve",
+        "category": "business",
+        "text": "telecom equipment supplier ericsson posted rise fourth quarter profit thanks client like deutsche telekom upgrade network operating profit three month december bn kronor bn bn kronor last year share tumbled however company reported profit margin less forecast analyst third quarter ericsson share dropped kronor early trading thursday however company remained optimistic earnings outlook sale fourth quarter rose bn kronor longterm growth driver industry remain solid ericsson said statement chief executive carlhenric svanberg explained world population access mobile communication exciting company vision allcommunicating world added mr svanberg however warned extra demand driven sale already dissipated business usual added sale first three month would subject normal seasonality whole ericsson returned net profit bn kronor compared loss bn kronor sale climbed billion kronor bn kronor",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9792,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share online auction house ebay fell afterhours trade wednesday quarterly profit failed meet market expectation despite seeing net profit rise october december year earlier wall street expected ebay stock fell afterhours trade end nasdaq ebays net revenue quarter rose boosted growth paypal payment service excluding special item ebays profit cent share analyst expected cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earned sale bn ebay president chief executive meg whitman called outstanding success generated tremendous momentum im confident ever decision investment making today ensure bright future company community user around world said ebay forecast revenue bn bn earnings excluding item per share analyst previously estimated ebay would achieve revenue bn earnings per share excluding item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 479,
+        "cosine": 0.9773,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest software firm reported rise profit topping market expectation net income last quarter bn rupee bn year earlier profit forecast bn rupee wipro offer service call centre foreign client worked half company fortune list wipro said demand strong allowing increase price charged face result dont look exciting said apurva shah analyst askraymond james guidance positive pricing going good news thirdquarter sale rose bn rupee one problem identified wipro high turnover staff said employee business process outsourcing operation replaced get control said vicechairman vivek paul wipro majority owned india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 478,
+        "cosine": 0.9751,
+        "title": "Ford gains from finance not cars",
+        "category": "business",
+        "text": "ford u car company reported higher fourth quarter fullyear profit thursday boosted buoyant period car loan unit net income bn bn nearly bn turnover rose bn bn fourth quarter alone ford reported net income compared loss year ago auto unit made loss fourth quarter turnover bn compared bn year ago though car truck loan profit saved day ford auto unit made pretax loss fourth quarter compared profit yearago period u sale dipped yesterday general motor result also showed finance unit strong contributor profit however ford working hard revitalise product portfolio unveiling fusion zephyr model international motor show detroit also brought number new model second half company gained momentum deliveringmore new product innovative breakthrough escape hybrid industry first fullhybrid sport utility vehicle said chairman chief executive officer bill ford also confronted operating challenge jaguar brand high industry marketing cost added ford declined provide guidance first quarter presentation new york january addition company said net income affected fourthquarter pretax charge taken reduce value receivable owed ford visteon former subsidiary recent new model introduced ford include ford five hundred mercury montego sedan ford freestyle crossover ford mustang land rover lrdiscovery volvo v north america europe total company vehicle unit sale increase unit fourthquarter vehicle unit sale totalled decline unit full year ford worldwide automotive division earned pretax profit improvement year ago",
+        "semantic_score": 3
+      }
+    ],
+    "word2vec_lemmatized_cbow_win2_dim300": [
+      {
+        "doc_id": 49,
+        "cosine": 0.9943,
+        "title": "Bad weather hits Nestle sales",
+        "category": "business",
+        "text": "combination bad weather rising raw material cost sluggish european economy hit sale swiss food drink giant nestle revenue dipped bn swiss franc bn bn sale ice cream mineral water dampened wet summer however nestle profit margin helped strong performance america china nestle raise dividend paying back debt nestle said strength swiss franc u dollar disposal business challenging trading condition europe dented sale poor summer across continent contrast prolonged heat wave severely affected demand ice cream sale bottled water also fell although chocolate coffee frozen good petcare product performed better elsewhere nestle said enjoyed exceptional year north america outperforming market term sale growth nestle added performed strongly africa asia despite impact high oil price political instability nestle total earnings interest remained broadly flat past year despite company managing boost profit margin well increasing dividend nestle plan buy back share worth bn swiss franc looking forward nestle forecast organic earnings growth although warned trading would remain competitive uncertainty remains future perrier iconic french mineral water owned nestle perrier locked longstanding dispute union productivity level business lead nestle consider selling firm option selling perrier still table chief executive peter brabeckletmathe confirmed thursday",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9925,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share online auction house ebay fell afterhours trade wednesday quarterly profit failed meet market expectation despite seeing net profit rise october december year earlier wall street expected ebay stock fell afterhours trade end nasdaq ebays net revenue quarter rose boosted growth paypal payment service excluding special item ebays profit cent share analyst expected cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earned sale bn ebay president chief executive meg whitman called outstanding success generated tremendous momentum im confident ever decision investment making today ensure bright future company community user around world said ebay forecast revenue bn bn earnings excluding item per share analyst previously estimated ebay would achieve revenue bn earnings per share excluding item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 359,
+        "cosine": 0.9922,
+        "title": "Record year for Chilean copper",
+        "category": "business",
+        "text": "chile copper industry registered record earnings bn governmental chilean copper commission cochilco reported strong demand china fastgrowing economy high price fuelled production said cochilco vice president patricio cartagena added boom allowed government collect tax mr cartagena said industry expects see investment worth bn next three year investment clearly going continue principle actor mining copper consolidation industry new project expansion support greater production australia bhp billiton operates la escondida world largest open pit copper mine planning invest bn stateowned codelco spend bn various project chile biggest copper producer world analyzing way keep price stable current high level without killing demand leading customer look substitute copper copper price reached year high october production chile expected rise million tonne said mr cartagena cochilco expects slight reduction copper price forecast export earnings fall",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 108,
+        "cosine": 0.992,
+        "title": "Lufthansa flies back to profit",
+        "category": "business",
+        "text": "german airline lufthansa returned profit posting huge loss preliminary report airline announced net profit euro compared loss euro operating profit euro ten time lufthansa hit tough competition dip demand following iraq war killer sars virus also hit trouble u catering business last year lufthansa showed sign recovery even european u airline teetering brink bankruptcy board lufthansa recommended paying dividend euro per share shareholder get dividend company said give detail result march",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 168,
+        "cosine": 0.9917,
+        "title": "Buyers snap up Jet Airways' shares",
+        "category": "business",
+        "text": "investor snapped share jet airway india biggest airline following launch much anticipated initial public offer ipo ipo million share fully sold within minute opening friday analyst expect jet raise least bn rupee offering interest jet ipo fuelled hope robust growth india air travel market share offer representing jet equity oversubscribed news agency reuters reported jet founded londonbased travel agent naresh goyal plan use cash buy new plane cut debt company grown rapidly since launched operation overtaking stateowned flag carrier indian airline however face stiff competition rival lowcost carrier jet ipo first series expected share offer indian company year move raise fund help business rapidlygrowing economy",
+        "semantic_score": 3
+      }
+    ],
+    "word2vec_lemmatized_skipgram_win2_dim300": [
+      {
+        "doc_id": 463,
+        "cosine": 0.9862,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share online auction house ebay fell afterhours trade wednesday quarterly profit failed meet market expectation despite seeing net profit rise october december year earlier wall street expected ebay stock fell afterhours trade end nasdaq ebays net revenue quarter rose boosted growth paypal payment service excluding special item ebays profit cent share analyst expected cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earned sale bn ebay president chief executive meg whitman called outstanding success generated tremendous momentum im confident ever decision investment making today ensure bright future company community user around world said ebay forecast revenue bn bn earnings excluding item per share analyst previously estimated ebay would achieve revenue bn earnings per share excluding item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 479,
+        "cosine": 0.9846,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest software firm reported rise profit topping market expectation net income last quarter bn rupee bn year earlier profit forecast bn rupee wipro offer service call centre foreign client worked half company fortune list wipro said demand strong allowing increase price charged face result dont look exciting said apurva shah analyst askraymond james guidance positive pricing going good news thirdquarter sale rose bn rupee one problem identified wipro high turnover staff said employee business process outsourcing operation replaced get control said vicechairman vivek paul wipro majority owned india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 287,
+        "cosine": 0.9837,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "u behemoth general electric posted jump quarterly sale profit declared great shape benefiting growth initiative excellent global economy said ge chief executive jeff immelt ge u biggest firm based stock market valuation ge net profit bn bn final three month sale came bn group whose business range jet engine nbc television channel forecast sustained growth year next ge share rose news ending friday lower industry ge well material financial industrial sector picking said steve roukis analyst fund manager matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine business delivered least doubledigit earnings growth said mr immelt full year gain less spectacular still respectable net profit bn last year ge bought vivendi universal merging nbc form nbc universal success universal studio film ray portrait jazz musician ray charles helped boost earnings unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 478,
+        "cosine": 0.9816,
+        "title": "Ford gains from finance not cars",
+        "category": "business",
+        "text": "ford u car company reported higher fourth quarter fullyear profit thursday boosted buoyant period car loan unit net income bn bn nearly bn turnover rose bn bn fourth quarter alone ford reported net income compared loss year ago auto unit made loss fourth quarter turnover bn compared bn year ago though car truck loan profit saved day ford auto unit made pretax loss fourth quarter compared profit yearago period u sale dipped yesterday general motor result also showed finance unit strong contributor profit however ford working hard revitalise product portfolio unveiling fusion zephyr model international motor show detroit also brought number new model second half company gained momentum deliveringmore new product innovative breakthrough escape hybrid industry first fullhybrid sport utility vehicle said chairman chief executive officer bill ford also confronted operating challenge jaguar brand high industry marketing cost added ford declined provide guidance first quarter presentation new york january addition company said net income affected fourthquarter pretax charge taken reduce value receivable owed ford visteon former subsidiary recent new model introduced ford include ford five hundred mercury montego sedan ford freestyle crossover ford mustang land rover lrdiscovery volvo v north america europe total company vehicle unit sale increase unit fourthquarter vehicle unit sale totalled decline unit full year ford worldwide automotive division earned pretax profit improvement year ago",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 117,
+        "cosine": 0.9807,
+        "title": "Ericsson sees earnings improve",
+        "category": "business",
+        "text": "telecom equipment supplier ericsson posted rise fourth quarter profit thanks client like deutsche telekom upgrade network operating profit three month december bn kronor bn bn kronor last year share tumbled however company reported profit margin less forecast analyst third quarter ericsson share dropped kronor early trading thursday however company remained optimistic earnings outlook sale fourth quarter rose bn kronor longterm growth driver industry remain solid ericsson said statement chief executive carlhenric svanberg explained world population access mobile communication exciting company vision allcommunicating world added mr svanberg however warned extra demand driven sale already dissipated business usual added sale first three month would subject normal seasonality whole ericsson returned net profit bn kronor compared loss bn kronor sale climbed billion kronor bn kronor",
+        "semantic_score": 3
+      }
+    ],
+    "word2vec_lemmatized_cbow_win4_dim300": [
+      {
+        "doc_id": 463,
+        "cosine": 0.9923,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share online auction house ebay fell afterhours trade wednesday quarterly profit failed meet market expectation despite seeing net profit rise october december year earlier wall street expected ebay stock fell afterhours trade end nasdaq ebays net revenue quarter rose boosted growth paypal payment service excluding special item ebays profit cent share analyst expected cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earned sale bn ebay president chief executive meg whitman called outstanding success generated tremendous momentum im confident ever decision investment making today ensure bright future company community user around world said ebay forecast revenue bn bn earnings excluding item per share analyst previously estimated ebay would achieve revenue bn earnings per share excluding item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 108,
+        "cosine": 0.992,
+        "title": "Lufthansa flies back to profit",
+        "category": "business",
+        "text": "german airline lufthansa returned profit posting huge loss preliminary report airline announced net profit euro compared loss euro operating profit euro ten time lufthansa hit tough competition dip demand following iraq war killer sars virus also hit trouble u catering business last year lufthansa showed sign recovery even european u airline teetering brink bankruptcy board lufthansa recommended paying dividend euro per share shareholder get dividend company said give detail result march",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 49,
+        "cosine": 0.991,
+        "title": "Bad weather hits Nestle sales",
+        "category": "business",
+        "text": "combination bad weather rising raw material cost sluggish european economy hit sale swiss food drink giant nestle revenue dipped bn swiss franc bn bn sale ice cream mineral water dampened wet summer however nestle profit margin helped strong performance america china nestle raise dividend paying back debt nestle said strength swiss franc u dollar disposal business challenging trading condition europe dented sale poor summer across continent contrast prolonged heat wave severely affected demand ice cream sale bottled water also fell although chocolate coffee frozen good petcare product performed better elsewhere nestle said enjoyed exceptional year north america outperforming market term sale growth nestle added performed strongly africa asia despite impact high oil price political instability nestle total earnings interest remained broadly flat past year despite company managing boost profit margin well increasing dividend nestle plan buy back share worth bn swiss franc looking forward nestle forecast organic earnings growth although warned trading would remain competitive uncertainty remains future perrier iconic french mineral water owned nestle perrier locked longstanding dispute union productivity level business lead nestle consider selling firm option selling perrier still table chief executive peter brabeckletmathe confirmed thursday",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 142,
+        "cosine": 0.9902,
+        "title": "Weak dollar trims Cadbury profits",
+        "category": "business",
+        "text": "world biggest confectionery firm cadbury schweppes reported modest rise profit weak dollar took bite result underlying pretax profit rose bn would higher currency movement stripped owner brand dairy milk dr pepper snapple generates sale outside uk cadbury said confident would hit target external commercial environment remains competitive confident strategy brand people deliver within goal range said chief executive todd stitzer modest profit rise expected analyst company said december poor summer weather hit soft drink sale europe cadbury said underlying sale growth helped confectionery brand including cadbury trident hall enjoyed successful year likeforlike sale drink sale strong growth u carbonated soft drink led dr pepper diet drink offset weaker sale europe cadbury added fuel growth costcutting programme saved bringing total cost saving since scheme began mid programme set close group factory shed workforce cadbury schweppes employ people worldwide uk",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 168,
+        "cosine": 0.9896,
+        "title": "Buyers snap up Jet Airways' shares",
+        "category": "business",
+        "text": "investor snapped share jet airway india biggest airline following launch much anticipated initial public offer ipo ipo million share fully sold within minute opening friday analyst expect jet raise least bn rupee offering interest jet ipo fuelled hope robust growth india air travel market share offer representing jet equity oversubscribed news agency reuters reported jet founded londonbased travel agent naresh goyal plan use cash buy new plane cut debt company grown rapidly since launched operation overtaking stateowned flag carrier indian airline however face stiff competition rival lowcost carrier jet ipo first series expected share offer indian company year move raise fund help business rapidlygrowing economy",
+        "semantic_score": 3
+      }
+    ],
+    "word2vec_lemmatized_skipgram_win4_dim300": [
+      {
+        "doc_id": 287,
+        "cosine": 0.9831,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "u behemoth general electric posted jump quarterly sale profit declared great shape benefiting growth initiative excellent global economy said ge chief executive jeff immelt ge u biggest firm based stock market valuation ge net profit bn bn final three month sale came bn group whose business range jet engine nbc television channel forecast sustained growth year next ge share rose news ending friday lower industry ge well material financial industrial sector picking said steve roukis analyst fund manager matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine business delivered least doubledigit earnings growth said mr immelt full year gain less spectacular still respectable net profit bn last year ge bought vivendi universal merging nbc form nbc universal success universal studio film ray portrait jazz musician ray charles helped boost earnings unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9794,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share online auction house ebay fell afterhours trade wednesday quarterly profit failed meet market expectation despite seeing net profit rise october december year earlier wall street expected ebay stock fell afterhours trade end nasdaq ebays net revenue quarter rose boosted growth paypal payment service excluding special item ebays profit cent share analyst expected cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earned sale bn ebay president chief executive meg whitman called outstanding success generated tremendous momentum im confident ever decision investment making today ensure bright future company community user around world said ebay forecast revenue bn bn earnings excluding item per share analyst previously estimated ebay would achieve revenue bn earnings per share excluding item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 117,
+        "cosine": 0.9778,
+        "title": "Ericsson sees earnings improve",
+        "category": "business",
+        "text": "telecom equipment supplier ericsson posted rise fourth quarter profit thanks client like deutsche telekom upgrade network operating profit three month december bn kronor bn bn kronor last year share tumbled however company reported profit margin less forecast analyst third quarter ericsson share dropped kronor early trading thursday however company remained optimistic earnings outlook sale fourth quarter rose bn kronor longterm growth driver industry remain solid ericsson said statement chief executive carlhenric svanberg explained world population access mobile communication exciting company vision allcommunicating world added mr svanberg however warned extra demand driven sale already dissipated business usual added sale first three month would subject normal seasonality whole ericsson returned net profit bn kronor compared loss bn kronor sale climbed billion kronor bn kronor",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 479,
+        "cosine": 0.9768,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest software firm reported rise profit topping market expectation net income last quarter bn rupee bn year earlier profit forecast bn rupee wipro offer service call centre foreign client worked half company fortune list wipro said demand strong allowing increase price charged face result dont look exciting said apurva shah analyst askraymond james guidance positive pricing going good news thirdquarter sale rose bn rupee one problem identified wipro high turnover staff said employee business process outsourcing operation replaced get control said vicechairman vivek paul wipro majority owned india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 111,
+        "cosine": 0.9744,
+        "title": "France Telecom gets Orange boost",
+        "category": "business",
+        "text": "strong growth subscription mobile phone network orange helped boost profit owner france telecom orange added five million new customer leading increase revenue increased takeup broadband telecom service also boosted france telecom profit showed rise bn euro bn bn france telecom spend euro buying minority shareholder data service provider equant france telecom one world largest telecom internet service provider saw fullyear sale rise bn euro orange enjoyed strong growth outside france united kingdom core market swelling subscriber base million france telecom broadband customer also increased rising million across europe end year firm said met main strategic objective growing individual business reducing large debt illfated expansion drive late saw france telecom debt soar bn euro however reduced bn euro result allow u improve financial structure focusing innovation drive strategy said chief executive thierry breton looking ahead company forecast likeforlike sale growth next three year france telecom consolidating interest equant provides telecom data service business subject approval shareholder two firm buy share equant already france telecom said would fund deal selling stake telephone directory company pagesjaunes",
+        "semantic_score": 3
+      }
+    ],
+    "word2vec_stemmed_cbow_win2_dim100": [
+      {
+        "doc_id": 479,
+        "cosine": 0.9921,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest softwar firm report rise profit top market expect net incom last quarter bn rupe bn year earlier profit forecast bn rupe wipro offer servic call centr foreign client work half compani fortun list wipro said demand strong allow increas price charg face result dont look excit said apurva shah analyst askraymond jame guidanc posit price go good news thirdquart sale rose bn rupe one problem identifi wipro high turnov staff said employe busi process outsourc oper replac get control said vicechairman vivek paul wipro major own india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 108,
+        "cosine": 0.9901,
+        "title": "Lufthansa flies back to profit",
+        "category": "business",
+        "text": "german airlin lufthansa return profit post huge loss preliminari report airlin announc net profit euro compar loss euro oper profit euro ten time lufthansa hit tough competit dip demand follow iraq war killer sar viru also hit troubl us cater busi last year lufthansa show sign recoveri even european us airlin teeter brink bankruptci board lufthansa recommend pay dividend euro per share sharehold get dividend compani said give detail result march",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 111,
+        "cosine": 0.9871,
+        "title": "France Telecom gets Orange boost",
+        "category": "business",
+        "text": "strong growth subscript mobil phone network orang help boost profit owner franc telecom orang ad five million new custom lead increas revenu increas takeup broadband telecom servic also boost franc telecom profit show rise bn euro bn bn franc telecom spend euro buy minor sharehold data servic provid equant franc telecom one world largest telecom internet servic provid saw fullyear sale rise bn euro orang enjoy strong growth outsid franc unit kingdom core market swell subscrib base million franc telecom broadband custom also increas rise million across europ end year firm said met main strateg object grow individu busi reduc larg debt illfat expans drive late saw franc telecom debt soar bn euro howev reduc bn euro result allow us improv financi structur focus innov drive strategi said chief execut thierri breton look ahead compani forecast likeforlik sale growth next three year franc telecom consolid interest equant provid telecom data servic busi subject approv sharehold two firm buy share equant alreadi franc telecom said would fund deal sell stake telephon directori compani pagesjaun",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 287,
+        "cosine": 0.9867,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "us behemoth gener electr post jump quarterli sale profit declar great shape benefit growth initi excel global economi said ge chief execut jeff immelt ge us biggest firm base stock market valuat ge net profit bn bn final three month sale came bn group whose busi rang jet engin nbc televis channel forecast sustain growth year next ge share rose news end friday lower industri ge well materi financi industri sector pick said steve rouki analyst fund manag matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine busi deliv least doubledigit earn growth said mr immelt full year gain less spectacular still respect net profit bn last year ge bought vivendi univers merg nbc form nbc univers success univers studio film ray portrait jazz musician ray charl help boost earn unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 50,
+        "cosine": 0.986,
+        "title": "Fiat mulls Ferrari market listing",
+        "category": "business",
+        "text": "ferrari could list stock market part overhaul fiat carmak oper financi time report said fiat set restructur busi reach bn bn euro bn settlement gm fiat ownership step consid includ list ferrari bring maserati alfa romeo closer togeth said despit strong sale alfa romeo fiat car busi make loss propos paper said could announc within day icon sportscar maker could list separ market fiat own stake ferrari best known domin formula one motor race team first bought busi consid float ferrari opt sell minor stake italian bank mediobanca euro bn sale valu ferrari own maserati brand bn euro price tag would chang maserati strip financi time said fiat may transfer maserati within wholli own alfa romeo divis effort exploit commerci synergi move would help alfa romeo maserati share market distribut research develop cost maserati ferrari sell car compani broke even fiat itali largest privat sector employ comment report chang fiat recent negoti end allianc gener motor us firm agre pay bn exit agreement could liabl buy fiat outright analyst said report restructur evid greater flexibl fiat develop busi",
+        "semantic_score": 3
+      }
+    ],
+    "word2vec_stemmed_skipgram_win2_dim100": [
+      {
+        "doc_id": 287,
+        "cosine": 0.985,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "us behemoth gener electr post jump quarterli sale profit declar great shape benefit growth initi excel global economi said ge chief execut jeff immelt ge us biggest firm base stock market valuat ge net profit bn bn final three month sale came bn group whose busi rang jet engin nbc televis channel forecast sustain growth year next ge share rose news end friday lower industri ge well materi financi industri sector pick said steve rouki analyst fund manag matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine busi deliv least doubledigit earn growth said mr immelt full year gain less spectacular still respect net profit bn last year ge bought vivendi univers merg nbc form nbc univers success univers studio film ray portrait jazz musician ray charl help boost earn unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 479,
+        "cosine": 0.9839,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest softwar firm report rise profit top market expect net incom last quarter bn rupe bn year earlier profit forecast bn rupe wipro offer servic call centr foreign client work half compani fortun list wipro said demand strong allow increas price charg face result dont look excit said apurva shah analyst askraymond jame guidanc posit price go good news thirdquart sale rose bn rupe one problem identifi wipro high turnov staff said employe busi process outsourc oper replac get control said vicechairman vivek paul wipro major own india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 117,
+        "cosine": 0.9827,
+        "title": "Ericsson sees earnings improve",
+        "category": "business",
+        "text": "telecom equip supplier ericsson post rise fourth quarter profit thank client like deutsch telekom upgrad network oper profit three month decemb bn kronor bn bn kronor last year share tumbl howev compani report profit margin less forecast analyst third quarter ericsson share drop kronor earli trade thursday howev compani remain optimist earn outlook sale fourth quarter rose bn kronor longterm growth driver industri remain solid ericsson said statement chief execut carlhenr svanberg explain world popul access mobil commun excit compani vision allcommun world ad mr svanberg howev warn extra demand driven sale alreadi dissip busi usual ad sale first three month would subject normal season whole ericsson return net profit bn kronor compar loss bn kronor sale climb billion kronor bn kronor",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9825,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share onlin auction hous ebay fell afterhour trade wednesday quarterli profit fail meet market expect despit see net profit rise octob decemb year earlier wall street expect ebay stock fell afterhour trade end nasdaq ebay net revenu quarter rose boost growth paypal payment servic exclud special item ebay profit cent share analyst expect cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earn sale bn ebay presid chief execut meg whitman call outstand success gener tremend momentum im confid ever decis invest make today ensur bright futur compani commun user around world said ebay forecast revenu bn bn earn exclud item per share analyst previous estim ebay would achiev revenu bn earn per share exclud item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 309,
+        "cosine": 0.978,
+        "title": "Strong quarterly growth for Nike",
+        "category": "business",
+        "text": "nike report best secondquart earn help strong demand athlet shoe convers sneaker global sport giant said post profit three month novemb period last year revenu increas bn bn period nike whose product endors tiger wood among sport star said demand continu grow result came strong first quarter year firm base beaverton oregon philip knight chairman chief execut said nike secondquart revenu earn per share reach alltim high level result solid perform across global portfolio busi unit state emerg market china russia turkey combin favour european exchang rate help drive much growth ad first half fiscal year book remain confid busi strategi consist execut allow us deliv goal healthi profit growth firm report worldwid futur order athlet footwear gear schedul deliveri decemb april bn higher order report period last year",
+        "semantic_score": 5
+      }
+    ],
+    "word2vec_stemmed_cbow_win4_dim100": [
+      {
+        "doc_id": 479,
+        "cosine": 0.9898,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest softwar firm report rise profit top market expect net incom last quarter bn rupe bn year earlier profit forecast bn rupe wipro offer servic call centr foreign client work half compani fortun list wipro said demand strong allow increas price charg face result dont look excit said apurva shah analyst askraymond jame guidanc posit price go good news thirdquart sale rose bn rupe one problem identifi wipro high turnov staff said employe busi process outsourc oper replac get control said vicechairman vivek paul wipro major own india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 108,
+        "cosine": 0.9883,
+        "title": "Lufthansa flies back to profit",
+        "category": "business",
+        "text": "german airlin lufthansa return profit post huge loss preliminari report airlin announc net profit euro compar loss euro oper profit euro ten time lufthansa hit tough competit dip demand follow iraq war killer sar viru also hit troubl us cater busi last year lufthansa show sign recoveri even european us airlin teeter brink bankruptci board lufthansa recommend pay dividend euro per share sharehold get dividend compani said give detail result march",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 111,
+        "cosine": 0.985,
+        "title": "France Telecom gets Orange boost",
+        "category": "business",
+        "text": "strong growth subscript mobil phone network orang help boost profit owner franc telecom orang ad five million new custom lead increas revenu increas takeup broadband telecom servic also boost franc telecom profit show rise bn euro bn bn franc telecom spend euro buy minor sharehold data servic provid equant franc telecom one world largest telecom internet servic provid saw fullyear sale rise bn euro orang enjoy strong growth outsid franc unit kingdom core market swell subscrib base million franc telecom broadband custom also increas rise million across europ end year firm said met main strateg object grow individu busi reduc larg debt illfat expans drive late saw franc telecom debt soar bn euro howev reduc bn euro result allow us improv financi structur focus innov drive strategi said chief execut thierri breton look ahead compani forecast likeforlik sale growth next three year franc telecom consolid interest equant provid telecom data servic busi subject approv sharehold two firm buy share equant alreadi franc telecom said would fund deal sell stake telephon directori compani pagesjaun",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 287,
+        "cosine": 0.9848,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "us behemoth gener electr post jump quarterli sale profit declar great shape benefit growth initi excel global economi said ge chief execut jeff immelt ge us biggest firm base stock market valuat ge net profit bn bn final three month sale came bn group whose busi rang jet engin nbc televis channel forecast sustain growth year next ge share rose news end friday lower industri ge well materi financi industri sector pick said steve rouki analyst fund manag matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine busi deliv least doubledigit earn growth said mr immelt full year gain less spectacular still respect net profit bn last year ge bought vivendi univers merg nbc form nbc univers success univers studio film ray portrait jazz musician ray charl help boost earn unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9834,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share onlin auction hous ebay fell afterhour trade wednesday quarterli profit fail meet market expect despit see net profit rise octob decemb year earlier wall street expect ebay stock fell afterhour trade end nasdaq ebay net revenu quarter rose boost growth paypal payment servic exclud special item ebay profit cent share analyst expect cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earn sale bn ebay presid chief execut meg whitman call outstand success gener tremend momentum im confid ever decis invest make today ensur bright futur compani commun user around world said ebay forecast revenu bn bn earn exclud item per share analyst previous estim ebay would achiev revenu bn earn per share exclud item",
+        "semantic_score": 4
+      }
+    ],
+    "word2vec_stemmed_skipgram_win4_dim100": [
+      {
+        "doc_id": 287,
+        "cosine": 0.984,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "us behemoth gener electr post jump quarterli sale profit declar great shape benefit growth initi excel global economi said ge chief execut jeff immelt ge us biggest firm base stock market valuat ge net profit bn bn final three month sale came bn group whose busi rang jet engin nbc televis channel forecast sustain growth year next ge share rose news end friday lower industri ge well materi financi industri sector pick said steve rouki analyst fund manag matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine busi deliv least doubledigit earn growth said mr immelt full year gain less spectacular still respect net profit bn last year ge bought vivendi univers merg nbc form nbc univers success univers studio film ray portrait jazz musician ray charl help boost earn unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 117,
+        "cosine": 0.9808,
+        "title": "Ericsson sees earnings improve",
+        "category": "business",
+        "text": "telecom equip supplier ericsson post rise fourth quarter profit thank client like deutsch telekom upgrad network oper profit three month decemb bn kronor bn bn kronor last year share tumbl howev compani report profit margin less forecast analyst third quarter ericsson share drop kronor earli trade thursday howev compani remain optimist earn outlook sale fourth quarter rose bn kronor longterm growth driver industri remain solid ericsson said statement chief execut carlhenr svanberg explain world popul access mobil commun excit compani vision allcommun world ad mr svanberg howev warn extra demand driven sale alreadi dissip busi usual ad sale first three month would subject normal season whole ericsson return net profit bn kronor compar loss bn kronor sale climb billion kronor bn kronor",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 479,
+        "cosine": 0.9799,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest softwar firm report rise profit top market expect net incom last quarter bn rupe bn year earlier profit forecast bn rupe wipro offer servic call centr foreign client work half compani fortun list wipro said demand strong allow increas price charg face result dont look excit said apurva shah analyst askraymond jame guidanc posit price go good news thirdquart sale rose bn rupe one problem identifi wipro high turnov staff said employe busi process outsourc oper replac get control said vicechairman vivek paul wipro major own india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9783,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share onlin auction hous ebay fell afterhour trade wednesday quarterli profit fail meet market expect despit see net profit rise octob decemb year earlier wall street expect ebay stock fell afterhour trade end nasdaq ebay net revenu quarter rose boost growth paypal payment servic exclud special item ebay profit cent share analyst expect cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earn sale bn ebay presid chief execut meg whitman call outstand success gener tremend momentum im confid ever decis invest make today ensur bright futur compani commun user around world said ebay forecast revenu bn bn earn exclud item per share analyst previous estim ebay would achiev revenu bn earn per share exclud item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 111,
+        "cosine": 0.9747,
+        "title": "France Telecom gets Orange boost",
+        "category": "business",
+        "text": "strong growth subscript mobil phone network orang help boost profit owner franc telecom orang ad five million new custom lead increas revenu increas takeup broadband telecom servic also boost franc telecom profit show rise bn euro bn bn franc telecom spend euro buy minor sharehold data servic provid equant franc telecom one world largest telecom internet servic provid saw fullyear sale rise bn euro orang enjoy strong growth outsid franc unit kingdom core market swell subscrib base million franc telecom broadband custom also increas rise million across europ end year firm said met main strateg object grow individu busi reduc larg debt illfat expans drive late saw franc telecom debt soar bn euro howev reduc bn euro result allow us improv financi structur focus innov drive strategi said chief execut thierri breton look ahead compani forecast likeforlik sale growth next three year franc telecom consolid interest equant provid telecom data servic busi subject approv sharehold two firm buy share equant alreadi franc telecom said would fund deal sell stake telephon directori compani pagesjaun",
+        "semantic_score": 5
+      }
+    ],
+    "word2vec_stemmed_cbow_win2_dim300": [
+      {
+        "doc_id": 479,
+        "cosine": 0.9937,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest softwar firm report rise profit top market expect net incom last quarter bn rupe bn year earlier profit forecast bn rupe wipro offer servic call centr foreign client work half compani fortun list wipro said demand strong allow increas price charg face result dont look excit said apurva shah analyst askraymond jame guidanc posit price go good news thirdquart sale rose bn rupe one problem identifi wipro high turnov staff said employe busi process outsourc oper replac get control said vicechairman vivek paul wipro major own india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 108,
+        "cosine": 0.9909,
+        "title": "Lufthansa flies back to profit",
+        "category": "business",
+        "text": "german airlin lufthansa return profit post huge loss preliminari report airlin announc net profit euro compar loss euro oper profit euro ten time lufthansa hit tough competit dip demand follow iraq war killer sar viru also hit troubl us cater busi last year lufthansa show sign recoveri even european us airlin teeter brink bankruptci board lufthansa recommend pay dividend euro per share sharehold get dividend compani said give detail result march",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9889,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share onlin auction hous ebay fell afterhour trade wednesday quarterli profit fail meet market expect despit see net profit rise octob decemb year earlier wall street expect ebay stock fell afterhour trade end nasdaq ebay net revenu quarter rose boost growth paypal payment servic exclud special item ebay profit cent share analyst expect cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earn sale bn ebay presid chief execut meg whitman call outstand success gener tremend momentum im confid ever decis invest make today ensur bright futur compani commun user around world said ebay forecast revenu bn bn earn exclud item per share analyst previous estim ebay would achiev revenu bn earn per share exclud item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 287,
+        "cosine": 0.9879,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "us behemoth gener electr post jump quarterli sale profit declar great shape benefit growth initi excel global economi said ge chief execut jeff immelt ge us biggest firm base stock market valuat ge net profit bn bn final three month sale came bn group whose busi rang jet engin nbc televis channel forecast sustain growth year next ge share rose news end friday lower industri ge well materi financi industri sector pick said steve rouki analyst fund manag matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine busi deliv least doubledigit earn growth said mr immelt full year gain less spectacular still respect net profit bn last year ge bought vivendi univers merg nbc form nbc univers success univers studio film ray portrait jazz musician ray charl help boost earn unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 111,
+        "cosine": 0.9874,
+        "title": "France Telecom gets Orange boost",
+        "category": "business",
+        "text": "strong growth subscript mobil phone network orang help boost profit owner franc telecom orang ad five million new custom lead increas revenu increas takeup broadband telecom servic also boost franc telecom profit show rise bn euro bn bn franc telecom spend euro buy minor sharehold data servic provid equant franc telecom one world largest telecom internet servic provid saw fullyear sale rise bn euro orang enjoy strong growth outsid franc unit kingdom core market swell subscrib base million franc telecom broadband custom also increas rise million across europ end year firm said met main strateg object grow individu busi reduc larg debt illfat expans drive late saw franc telecom debt soar bn euro howev reduc bn euro result allow us improv financi structur focus innov drive strategi said chief execut thierri breton look ahead compani forecast likeforlik sale growth next three year franc telecom consolid interest equant provid telecom data servic busi subject approv sharehold two firm buy share equant alreadi franc telecom said would fund deal sell stake telephon directori compani pagesjaun",
+        "semantic_score": 5
+      }
+    ],
+    "word2vec_stemmed_skipgram_win2_dim300": [
+      {
+        "doc_id": 479,
+        "cosine": 0.9854,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest softwar firm report rise profit top market expect net incom last quarter bn rupe bn year earlier profit forecast bn rupe wipro offer servic call centr foreign client work half compani fortun list wipro said demand strong allow increas price charg face result dont look excit said apurva shah analyst askraymond jame guidanc posit price go good news thirdquart sale rose bn rupe one problem identifi wipro high turnov staff said employe busi process outsourc oper replac get control said vicechairman vivek paul wipro major own india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 287,
+        "cosine": 0.9847,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "us behemoth gener electr post jump quarterli sale profit declar great shape benefit growth initi excel global economi said ge chief execut jeff immelt ge us biggest firm base stock market valuat ge net profit bn bn final three month sale came bn group whose busi rang jet engin nbc televis channel forecast sustain growth year next ge share rose news end friday lower industri ge well materi financi industri sector pick said steve rouki analyst fund manag matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine busi deliv least doubledigit earn growth said mr immelt full year gain less spectacular still respect net profit bn last year ge bought vivendi univers merg nbc form nbc univers success univers studio film ray portrait jazz musician ray charl help boost earn unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9842,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share onlin auction hous ebay fell afterhour trade wednesday quarterli profit fail meet market expect despit see net profit rise octob decemb year earlier wall street expect ebay stock fell afterhour trade end nasdaq ebay net revenu quarter rose boost growth paypal payment servic exclud special item ebay profit cent share analyst expect cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earn sale bn ebay presid chief execut meg whitman call outstand success gener tremend momentum im confid ever decis invest make today ensur bright futur compani commun user around world said ebay forecast revenu bn bn earn exclud item per share analyst previous estim ebay would achiev revenu bn earn per share exclud item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 117,
+        "cosine": 0.9814,
+        "title": "Ericsson sees earnings improve",
+        "category": "business",
+        "text": "telecom equip supplier ericsson post rise fourth quarter profit thank client like deutsch telekom upgrad network oper profit three month decemb bn kronor bn bn kronor last year share tumbl howev compani report profit margin less forecast analyst third quarter ericsson share drop kronor earli trade thursday howev compani remain optimist earn outlook sale fourth quarter rose bn kronor longterm growth driver industri remain solid ericsson said statement chief execut carlhenr svanberg explain world popul access mobil commun excit compani vision allcommun world ad mr svanberg howev warn extra demand driven sale alreadi dissip busi usual ad sale first three month would subject normal season whole ericsson return net profit bn kronor compar loss bn kronor sale climb billion kronor bn kronor",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 111,
+        "cosine": 0.9796,
+        "title": "France Telecom gets Orange boost",
+        "category": "business",
+        "text": "strong growth subscript mobil phone network orang help boost profit owner franc telecom orang ad five million new custom lead increas revenu increas takeup broadband telecom servic also boost franc telecom profit show rise bn euro bn bn franc telecom spend euro buy minor sharehold data servic provid equant franc telecom one world largest telecom internet servic provid saw fullyear sale rise bn euro orang enjoy strong growth outsid franc unit kingdom core market swell subscrib base million franc telecom broadband custom also increas rise million across europ end year firm said met main strateg object grow individu busi reduc larg debt illfat expans drive late saw franc telecom debt soar bn euro howev reduc bn euro result allow us improv financi structur focus innov drive strategi said chief execut thierri breton look ahead compani forecast likeforlik sale growth next three year franc telecom consolid interest equant provid telecom data servic busi subject approv sharehold two firm buy share equant alreadi franc telecom said would fund deal sell stake telephon directori compani pagesjaun",
+        "semantic_score": 5
+      }
+    ],
+    "word2vec_stemmed_cbow_win4_dim300": [
+      {
+        "doc_id": 479,
+        "cosine": 0.99,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest softwar firm report rise profit top market expect net incom last quarter bn rupe bn year earlier profit forecast bn rupe wipro offer servic call centr foreign client work half compani fortun list wipro said demand strong allow increas price charg face result dont look excit said apurva shah analyst askraymond jame guidanc posit price go good news thirdquart sale rose bn rupe one problem identifi wipro high turnov staff said employe busi process outsourc oper replac get control said vicechairman vivek paul wipro major own india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 108,
+        "cosine": 0.9882,
+        "title": "Lufthansa flies back to profit",
+        "category": "business",
+        "text": "german airlin lufthansa return profit post huge loss preliminari report airlin announc net profit euro compar loss euro oper profit euro ten time lufthansa hit tough competit dip demand follow iraq war killer sar viru also hit troubl us cater busi last year lufthansa show sign recoveri even european us airlin teeter brink bankruptci board lufthansa recommend pay dividend euro per share sharehold get dividend compani said give detail result march",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 236,
+        "cosine": 0.9857,
+        "title": "Britannia members' £42m windfall",
+        "category": "business",
+        "text": "britannia build societi member receiv profit share worth averag member uk second largest build societi share receiv windfal depend much borrow invest member earn reward point entitl share societi profit payout bigger last year stricter elig rule last year britannia member share averag payment qualifi year payment custom must member least two year decemb britannia also stop make payment member worth less qualifi profit share member must either mortgag invest account deposit account custom also qualifi perman interest bear share pib profit share scheme introduc paid britannia unveil result wednesday",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 111,
+        "cosine": 0.9854,
+        "title": "France Telecom gets Orange boost",
+        "category": "business",
+        "text": "strong growth subscript mobil phone network orang help boost profit owner franc telecom orang ad five million new custom lead increas revenu increas takeup broadband telecom servic also boost franc telecom profit show rise bn euro bn bn franc telecom spend euro buy minor sharehold data servic provid equant franc telecom one world largest telecom internet servic provid saw fullyear sale rise bn euro orang enjoy strong growth outsid franc unit kingdom core market swell subscrib base million franc telecom broadband custom also increas rise million across europ end year firm said met main strateg object grow individu busi reduc larg debt illfat expans drive late saw franc telecom debt soar bn euro howev reduc bn euro result allow us improv financi structur focus innov drive strategi said chief execut thierri breton look ahead compani forecast likeforlik sale growth next three year franc telecom consolid interest equant provid telecom data servic busi subject approv sharehold two firm buy share equant alreadi franc telecom said would fund deal sell stake telephon directori compani pagesjaun",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9852,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share onlin auction hous ebay fell afterhour trade wednesday quarterli profit fail meet market expect despit see net profit rise octob decemb year earlier wall street expect ebay stock fell afterhour trade end nasdaq ebay net revenu quarter rose boost growth paypal payment servic exclud special item ebay profit cent share analyst expect cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earn sale bn ebay presid chief execut meg whitman call outstand success gener tremend momentum im confid ever decis invest make today ensur bright futur compani commun user around world said ebay forecast revenu bn bn earn exclud item per share analyst previous estim ebay would achiev revenu bn earn per share exclud item",
+        "semantic_score": 4
+      }
+    ],
+    "word2vec_stemmed_skipgram_win4_dim300": [
+      {
+        "doc_id": 287,
+        "cosine": 0.9808,
+        "title": "GE sees 'excellent' world economy",
+        "category": "business",
+        "text": "us behemoth gener electr post jump quarterli sale profit declar great shape benefit growth initi excel global economi said ge chief execut jeff immelt ge us biggest firm base stock market valuat ge net profit bn bn final three month sale came bn group whose busi rang jet engin nbc televis channel forecast sustain growth year next ge share rose news end friday lower industri ge well materi financi industri sector pick said steve rouki analyst fund manag matrix asset advisor share ge ge said order fourth quarter higher period growth across board fourth quarter nine busi deliv least doubledigit earn growth said mr immelt full year gain less spectacular still respect net profit bn last year ge bought vivendi univers merg nbc form nbc univers success univers studio film ray portrait jazz musician ray charl help boost earn unit",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 117,
+        "cosine": 0.979,
+        "title": "Ericsson sees earnings improve",
+        "category": "business",
+        "text": "telecom equip supplier ericsson post rise fourth quarter profit thank client like deutsch telekom upgrad network oper profit three month decemb bn kronor bn bn kronor last year share tumbl howev compani report profit margin less forecast analyst third quarter ericsson share drop kronor earli trade thursday howev compani remain optimist earn outlook sale fourth quarter rose bn kronor longterm growth driver industri remain solid ericsson said statement chief execut carlhenr svanberg explain world popul access mobil commun excit compani vision allcommun world ad mr svanberg howev warn extra demand driven sale alreadi dissip busi usual ad sale first three month would subject normal season whole ericsson return net profit bn kronor compar loss bn kronor sale climb billion kronor bn kronor",
+        "semantic_score": 5
+      },
+      {
+        "doc_id": 479,
+        "cosine": 0.9765,
+        "title": "Wipro beats forecasts once again",
+        "category": "business",
+        "text": "wipro india thirdbiggest softwar firm report rise profit top market expect net incom last quarter bn rupe bn year earlier profit forecast bn rupe wipro offer servic call centr foreign client work half compani fortun list wipro said demand strong allow increas price charg face result dont look excit said apurva shah analyst askraymond jame guidanc posit price go good news thirdquart sale rose bn rupe one problem identifi wipro high turnov staff said employe busi process outsourc oper replac get control said vicechairman vivek paul wipro major own india richest man azim premji",
+        "semantic_score": 3
+      },
+      {
+        "doc_id": 463,
+        "cosine": 0.9751,
+        "title": "Wall Street cool to eBay's profit",
+        "category": "business",
+        "text": "share onlin auction hous ebay fell afterhour trade wednesday quarterli profit fail meet market expect despit see net profit rise octob decemb year earlier wall street expect ebay stock fell afterhour trade end nasdaq ebay net revenu quarter rose boost growth paypal payment servic exclud special item ebay profit cent share analyst expect cent think wall street gotten bit ahead ebay quarter year said janco partner analyst martin pyykkonen whole ebay earn sale bn ebay presid chief execut meg whitman call outstand success gener tremend momentum im confid ever decis invest make today ensur bright futur compani commun user around world said ebay forecast revenu bn bn earn exclud item per share analyst previous estim ebay would achiev revenu bn earn per share exclud item",
+        "semantic_score": 4
+      },
+      {
+        "doc_id": 111,
+        "cosine": 0.9725,
+        "title": "France Telecom gets Orange boost",
+        "category": "business",
+        "text": "strong growth subscript mobil phone network orang help boost profit owner franc telecom orang ad five million new custom lead increas revenu increas takeup broadband telecom servic also boost franc telecom profit show rise bn euro bn bn franc telecom spend euro buy minor sharehold data servic provid equant franc telecom one world largest telecom internet servic provid saw fullyear sale rise bn euro orang enjoy strong growth outsid franc unit kingdom core market swell subscrib base million franc telecom broadband custom also increas rise million across europ end year firm said met main strateg object grow individu busi reduc larg debt illfat expans drive late saw franc telecom debt soar bn euro howev reduc bn euro result allow us improv financi structur focus innov drive strategi said chief execut thierri breton look ahead compani forecast likeforlik sale growth next three year franc telecom consolid interest equant provid telecom data servic busi subject approv sharehold two firm buy share equant alreadi franc telecom said would fund deal sell stake telephon directori compani pagesjaun",
+        "semantic_score": 5
+      }
+    ]
+  },
+  "cosine_summary": [
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim300",
+      "doc_ids": [
+        49,
+        463,
+        359,
+        108,
+        168
+      ],
+      "cosine_scores": [
+        0.9943,
+        0.9925,
+        0.9922,
+        0.992,
+        0.9917
+      ],
+      "cosine_avg": 0.9925
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim100",
+      "doc_ids": [
+        49,
+        108,
+        463,
+        479,
+        168
+      ],
+      "cosine_scores": [
+        0.992,
+        0.9914,
+        0.9908,
+        0.9907,
+        0.9907
+      ],
+      "cosine_avg": 0.9911
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim300",
+      "doc_ids": [
+        463,
+        108,
+        49,
+        142,
+        168
+      ],
+      "cosine_scores": [
+        0.9923,
+        0.992,
+        0.991,
+        0.9902,
+        0.9896
+      ],
+      "cosine_avg": 0.991
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim300",
+      "doc_ids": [
+        479,
+        108,
+        463,
+        287,
+        111
+      ],
+      "cosine_scores": [
+        0.9937,
+        0.9909,
+        0.9889,
+        0.9879,
+        0.9874
+      ],
+      "cosine_avg": 0.9898
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim100",
+      "doc_ids": [
+        463,
+        108,
+        49,
+        479,
+        142
+      ],
+      "cosine_scores": [
+        0.9905,
+        0.99,
+        0.9882,
+        0.988,
+        0.988
+      ],
+      "cosine_avg": 0.9889
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim100",
+      "doc_ids": [
+        479,
+        108,
+        111,
+        287,
+        50
+      ],
+      "cosine_scores": [
+        0.9921,
+        0.9901,
+        0.9871,
+        0.9867,
+        0.986
+      ],
+      "cosine_avg": 0.9884
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim300",
+      "doc_ids": [
+        479,
+        108,
+        236,
+        111,
+        463
+      ],
+      "cosine_scores": [
+        0.99,
+        0.9882,
+        0.9857,
+        0.9854,
+        0.9852
+      ],
+      "cosine_avg": 0.9869
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim100",
+      "doc_ids": [
+        479,
+        108,
+        111,
+        287,
+        463
+      ],
+      "cosine_scores": [
+        0.9898,
+        0.9883,
+        0.985,
+        0.9848,
+        0.9834
+      ],
+      "cosine_avg": 0.9863
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim100",
+      "doc_ids": [
+        463,
+        287,
+        479,
+        142,
+        117
+      ],
+      "cosine_scores": [
+        0.9858,
+        0.9854,
+        0.9829,
+        0.9822,
+        0.9811
+      ],
+      "cosine_avg": 0.9835
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim300",
+      "doc_ids": [
+        463,
+        479,
+        287,
+        478,
+        117
+      ],
+      "cosine_scores": [
+        0.9862,
+        0.9846,
+        0.9837,
+        0.9816,
+        0.9807
+      ],
+      "cosine_avg": 0.9834
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim300",
+      "doc_ids": [
+        479,
+        287,
+        463,
+        117,
+        111
+      ],
+      "cosine_scores": [
+        0.9854,
+        0.9847,
+        0.9842,
+        0.9814,
+        0.9796
+      ],
+      "cosine_avg": 0.9831
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim100",
+      "doc_ids": [
+        287,
+        479,
+        117,
+        463,
+        309
+      ],
+      "cosine_scores": [
+        0.985,
+        0.9839,
+        0.9827,
+        0.9825,
+        0.978
+      ],
+      "cosine_avg": 0.9824
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim100",
+      "doc_ids": [
+        287,
+        117,
+        463,
+        479,
+        478
+      ],
+      "cosine_scores": [
+        0.9848,
+        0.9816,
+        0.9792,
+        0.9773,
+        0.9751
+      ],
+      "cosine_avg": 0.9796
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim100",
+      "doc_ids": [
+        287,
+        117,
+        479,
+        463,
+        111
+      ],
+      "cosine_scores": [
+        0.984,
+        0.9808,
+        0.9799,
+        0.9783,
+        0.9747
+      ],
+      "cosine_avg": 0.9795
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim300",
+      "doc_ids": [
+        287,
+        463,
+        117,
+        479,
+        111
+      ],
+      "cosine_scores": [
+        0.9831,
+        0.9794,
+        0.9778,
+        0.9768,
+        0.9744
+      ],
+      "cosine_avg": 0.9783
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim300",
+      "doc_ids": [
+        287,
+        117,
+        479,
+        463,
+        111
+      ],
+      "cosine_scores": [
+        0.9808,
+        0.979,
+        0.9765,
+        0.9751,
+        0.9725
+      ],
+      "cosine_avg": 0.9768
+    }
+  ],
+  "semantic_summary": [
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim100",
+      "semantic_scores": [
+        4,
+        4,
+        5,
+        3,
+        4
+      ],
+      "semantic_avg": 4.0
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim300",
+      "semantic_scores": [
+        4,
+        4,
+        5,
+        4,
+        3
+      ],
+      "semantic_avg": 4.0
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim100",
+      "semantic_scores": [
+        3,
+        5,
+        3,
+        4,
+        5
+      ],
+      "semantic_avg": 4.0
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim100",
+      "semantic_scores": [
+        3,
+        3,
+        5,
+        4,
+        5
+      ],
+      "semantic_avg": 4.0
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim300",
+      "semantic_scores": [
+        3,
+        3,
+        4,
+        5,
+        5
+      ],
+      "semantic_avg": 4.0
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim300",
+      "semantic_scores": [
+        3,
+        5,
+        3,
+        4,
+        5
+      ],
+      "semantic_avg": 4.0
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim300",
+      "semantic_scores": [
+        5,
+        4,
+        3,
+        4,
+        3
+      ],
+      "semantic_avg": 3.8
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim100",
+      "semantic_scores": [
+        5,
+        4,
+        4,
+        3,
+        3
+      ],
+      "semantic_avg": 3.8
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim300",
+      "semantic_scores": [
+        3,
+        4,
+        4,
+        3,
+        5
+      ],
+      "semantic_avg": 3.8
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim100",
+      "semantic_scores": [
+        3,
+        4,
+        5,
+        3,
+        4
+      ],
+      "semantic_avg": 3.8
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim300",
+      "semantic_scores": [
+        3,
+        4,
+        3,
+        5,
+        4
+      ],
+      "semantic_avg": 3.8
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim100",
+      "semantic_scores": [
+        3,
+        4,
+        5,
+        3,
+        3
+      ],
+      "semantic_avg": 3.6
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim100",
+      "semantic_scores": [
+        4,
+        3,
+        3,
+        4,
+        3
+      ],
+      "semantic_avg": 3.4
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim300",
+      "semantic_scores": [
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "semantic_avg": 3.2
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim100",
+      "semantic_scores": [
+        3,
+        3,
+        4,
+        3,
+        3
+      ],
+      "semantic_avg": 3.2
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim300",
+      "semantic_scores": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "semantic_avg": 3.2
+    }
+  ],
+  "jaccard_matrix": {
+    "word2vec_lemmatized_cbow_win2_dim100": {
+      "word2vec_lemmatized_cbow_win2_dim100": 1.0,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.25,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.67,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.25,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.67,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.25,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.67,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.25,
+      "word2vec_stemmed_cbow_win2_dim100": 0.25,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.25,
+      "word2vec_stemmed_cbow_win4_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.25,
+      "word2vec_stemmed_cbow_win2_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.25,
+      "word2vec_stemmed_cbow_win4_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.25
+    },
+    "word2vec_lemmatized_skipgram_win2_dim100": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim100": 1.0,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.43,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.67,
+      "word2vec_stemmed_cbow_win2_dim100": 0.25,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.67,
+      "word2vec_stemmed_cbow_win4_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.67,
+      "word2vec_stemmed_cbow_win2_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.67,
+      "word2vec_stemmed_cbow_win4_dim300": 0.25,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.67
+    },
+    "word2vec_lemmatized_cbow_win4_dim100": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.67,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.43,
+      "word2vec_lemmatized_cbow_win4_dim100": 1.0,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.25,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.43,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.25,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.67,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.25,
+      "word2vec_stemmed_cbow_win2_dim100": 0.25,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.25,
+      "word2vec_stemmed_cbow_win4_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.25,
+      "word2vec_stemmed_cbow_win2_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.25,
+      "word2vec_stemmed_cbow_win4_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.25
+    },
+    "word2vec_lemmatized_skipgram_win4_dim100": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim100": 1.0,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win2_dim300": 1.0,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.67,
+      "word2vec_stemmed_cbow_win2_dim100": 0.25,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.67,
+      "word2vec_stemmed_cbow_win4_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.67,
+      "word2vec_stemmed_cbow_win2_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.67,
+      "word2vec_stemmed_cbow_win4_dim300": 0.25,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.67
+    },
+    "word2vec_lemmatized_cbow_win2_dim300": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.67,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.11,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.43,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.11,
+      "word2vec_lemmatized_cbow_win2_dim300": 1.0,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.11,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.67,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.11,
+      "word2vec_stemmed_cbow_win2_dim100": 0.11,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.11,
+      "word2vec_stemmed_cbow_win4_dim100": 0.25,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.11,
+      "word2vec_stemmed_cbow_win2_dim300": 0.25,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.11,
+      "word2vec_stemmed_cbow_win4_dim300": 0.25,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.11
+    },
+    "word2vec_lemmatized_skipgram_win2_dim300": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim100": 1.0,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win2_dim300": 1.0,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.67,
+      "word2vec_stemmed_cbow_win2_dim100": 0.25,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.67,
+      "word2vec_stemmed_cbow_win4_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.67,
+      "word2vec_stemmed_cbow_win2_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.67,
+      "word2vec_stemmed_cbow_win4_dim300": 0.25,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.67
+    },
+    "word2vec_lemmatized_cbow_win4_dim300": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.67,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.25,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.67,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.11,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.67,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.11,
+      "word2vec_lemmatized_cbow_win4_dim300": 1.0,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.11,
+      "word2vec_stemmed_cbow_win2_dim100": 0.11,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.11,
+      "word2vec_stemmed_cbow_win4_dim100": 0.25,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.11,
+      "word2vec_stemmed_cbow_win2_dim300": 0.25,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.11,
+      "word2vec_stemmed_cbow_win4_dim300": 0.25,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.11
+    },
+    "word2vec_lemmatized_skipgram_win4_dim300": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win4_dim300": 1.0,
+      "word2vec_stemmed_cbow_win2_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.67,
+      "word2vec_stemmed_cbow_win4_dim100": 0.67,
+      "word2vec_stemmed_skipgram_win4_dim100": 1.0,
+      "word2vec_stemmed_cbow_win2_dim300": 0.67,
+      "word2vec_stemmed_skipgram_win2_dim300": 1.0,
+      "word2vec_stemmed_cbow_win4_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim300": 1.0
+    },
+    "word2vec_stemmed_cbow_win2_dim100": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.25,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.25,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.25,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.43,
+      "word2vec_stemmed_cbow_win2_dim100": 1.0,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.25,
+      "word2vec_stemmed_cbow_win4_dim100": 0.67,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.43,
+      "word2vec_stemmed_cbow_win2_dim300": 0.67,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.43,
+      "word2vec_stemmed_cbow_win4_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.43
+    },
+    "word2vec_stemmed_skipgram_win2_dim100": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.67,
+      "word2vec_stemmed_cbow_win2_dim100": 0.25,
+      "word2vec_stemmed_skipgram_win2_dim100": 1.0,
+      "word2vec_stemmed_cbow_win4_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.67,
+      "word2vec_stemmed_cbow_win2_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.67,
+      "word2vec_stemmed_cbow_win4_dim300": 0.25,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.67
+    },
+    "word2vec_stemmed_cbow_win4_dim100": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.43,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.43,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.43,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.43,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.43,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.67,
+      "word2vec_stemmed_cbow_win2_dim100": 0.67,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.43,
+      "word2vec_stemmed_cbow_win4_dim100": 1.0,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.67,
+      "word2vec_stemmed_cbow_win2_dim300": 1.0,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.67,
+      "word2vec_stemmed_cbow_win4_dim300": 0.67,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.67
+    },
+    "word2vec_stemmed_skipgram_win4_dim100": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win4_dim300": 1.0,
+      "word2vec_stemmed_cbow_win2_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.67,
+      "word2vec_stemmed_cbow_win4_dim100": 0.67,
+      "word2vec_stemmed_skipgram_win4_dim100": 1.0,
+      "word2vec_stemmed_cbow_win2_dim300": 0.67,
+      "word2vec_stemmed_skipgram_win2_dim300": 1.0,
+      "word2vec_stemmed_cbow_win4_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim300": 1.0
+    },
+    "word2vec_stemmed_cbow_win2_dim300": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.43,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.43,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.43,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.43,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.43,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.67,
+      "word2vec_stemmed_cbow_win2_dim100": 0.67,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.43,
+      "word2vec_stemmed_cbow_win4_dim100": 1.0,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.67,
+      "word2vec_stemmed_cbow_win2_dim300": 1.0,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.67,
+      "word2vec_stemmed_cbow_win4_dim300": 0.67,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.67
+    },
+    "word2vec_stemmed_skipgram_win2_dim300": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win4_dim300": 1.0,
+      "word2vec_stemmed_cbow_win2_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.67,
+      "word2vec_stemmed_cbow_win4_dim100": 0.67,
+      "word2vec_stemmed_skipgram_win4_dim100": 1.0,
+      "word2vec_stemmed_cbow_win2_dim300": 0.67,
+      "word2vec_stemmed_skipgram_win2_dim300": 1.0,
+      "word2vec_stemmed_cbow_win4_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim300": 1.0
+    },
+    "word2vec_stemmed_cbow_win4_dim300": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.43,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.25,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.43,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.25,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.25,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim300": 0.43,
+      "word2vec_stemmed_cbow_win2_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.25,
+      "word2vec_stemmed_cbow_win4_dim100": 0.67,
+      "word2vec_stemmed_skipgram_win4_dim100": 0.43,
+      "word2vec_stemmed_cbow_win2_dim300": 0.67,
+      "word2vec_stemmed_skipgram_win2_dim300": 0.43,
+      "word2vec_stemmed_cbow_win4_dim300": 1.0,
+      "word2vec_stemmed_skipgram_win4_dim300": 0.43
+    },
+    "word2vec_stemmed_skipgram_win4_dim300": {
+      "word2vec_lemmatized_cbow_win2_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win2_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim100": 0.25,
+      "word2vec_lemmatized_skipgram_win4_dim100": 0.67,
+      "word2vec_lemmatized_cbow_win2_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win2_dim300": 0.67,
+      "word2vec_lemmatized_cbow_win4_dim300": 0.11,
+      "word2vec_lemmatized_skipgram_win4_dim300": 1.0,
+      "word2vec_stemmed_cbow_win2_dim100": 0.43,
+      "word2vec_stemmed_skipgram_win2_dim100": 0.67,
+      "word2vec_stemmed_cbow_win4_dim100": 0.67,
+      "word2vec_stemmed_skipgram_win4_dim100": 1.0,
+      "word2vec_stemmed_cbow_win2_dim300": 0.67,
+      "word2vec_stemmed_skipgram_win2_dim300": 1.0,
+      "word2vec_stemmed_cbow_win4_dim300": 0.43,
+      "word2vec_stemmed_skipgram_win4_dim300": 1.0
+    }
+  },
+  "model_count": 16
+}
